@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|c:\\users\\jaygu\\desktop\\qeydiyyat\\qeydiyyat\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|solutionrelative:qeydiyyat\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|c:\\users\\jaygu\\desktop\\qeydiyyat\\qeydiyyat\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|solutionrelative:qeydiyyat\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|c:\\users\\jaygu\\desktop\\qeydiyyat\\qeydiyyat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27049778-747C-4104-B18B-18075CAE32D6}|Qeydiyyat\\Qeydiyyat.csproj|solutionrelative:qeydiyyat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\User.cs",
+              "RelativeDocumentMoniker": "Qeydiyyat\\User.cs",
+              "ToolTip": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\User.cs",
+              "RelativeToolTip": "Qeydiyyat\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T21:18:11.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\Person.cs",
+              "RelativeDocumentMoniker": "Qeydiyyat\\Person.cs",
+              "ToolTip": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\Person.cs",
+              "RelativeToolTip": "Qeydiyyat\\Person.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAwwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T21:18:00.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\Program.cs",
+              "RelativeDocumentMoniker": "Qeydiyyat\\Program.cs",
+              "ToolTip": "C:\\Users\\jaygu\\Desktop\\Qeydiyyat\\Qeydiyyat\\Program.cs",
+              "RelativeToolTip": "Qeydiyyat\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T21:13:22.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

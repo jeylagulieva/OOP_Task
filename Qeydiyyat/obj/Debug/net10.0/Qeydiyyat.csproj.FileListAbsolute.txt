@@ -1,0 +1,15 @@
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\bin\Debug\net10.0\Qeydiyyat.exe
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\bin\Debug\net10.0\Qeydiyyat.deps.json
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\bin\Debug\net10.0\Qeydiyyat.runtimeconfig.json
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\bin\Debug\net10.0\Qeydiyyat.dll
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\bin\Debug\net10.0\Qeydiyyat.pdb
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.AssemblyInfoInputs.cache
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.AssemblyInfo.cs
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.csproj.CoreCompileInputs.cache
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.dll
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\refint\Qeydiyyat.dll
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.pdb
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.genruntimeconfig.cache
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\ref\Qeydiyyat.dll
+C:\Users\jaygu\Desktop\Qeydiyyat\Qeydiyyat\obj\Debug\net10.0\Qeydiyyat.csproj.Up2Date
